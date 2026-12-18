@@ -1,0 +1,6 @@
+chess
+chess.exe
+*.o
+__pycache__/
+*.py[cod]
+.venv/
